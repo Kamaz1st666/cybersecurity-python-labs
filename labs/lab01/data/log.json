@@ -1,0 +1,98 @@
+[
+    {
+        "event": "login",
+        "user": "user01",
+        "result": "success",
+        "timestamp": "2026-12-24 22:50:53",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "user02",
+        "result": "failure",
+        "timestamp": "2026-12-24 22:50:53",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "unknown",
+        "result": "failure",
+        "timestamp": "2026-12-24 22:50:53",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "user03",
+        "result": "success",
+        "timestamp": "2026-12-24 22:50:53",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "user04",
+        "result": "failure",
+        "timestamp": "2026-12-24 22:50:53",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "user05",
+        "result": "failure",
+        "timestamp": "2026-12-24 22:50:54",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "user01",
+        "result": "success",
+        "timestamp": "2026-12-24 22:52:24",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "user02",
+        "result": "failure",
+        "timestamp": "2026-12-24 22:52:24",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "unknown",
+        "result": "failure",
+        "timestamp": "2026-12-24 22:52:24",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "user03",
+        "result": "success",
+        "timestamp": "2026-12-24 22:52:24",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "user04",
+        "result": "failure",
+        "timestamp": "2026-12-24 22:52:24",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "user05",
+        "result": "failure",
+        "timestamp": "2026-12-24 22:52:24",
+        "args": [],
+        "kwargs": {}
+    }
+]
