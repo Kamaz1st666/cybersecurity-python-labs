@@ -1,0 +1,103 @@
+{
+    "total_commands": 12,
+    "root_executions": 10,
+    "suspicious_commands": 7,
+    "commands_by_user": {
+        "carol": 5,
+        "alice": 3,
+        "dave": 2,
+        "bob": 1,
+        "eve": 1
+    },
+    "suspicious_by_user": {
+        "carol": 5,
+        "dave": 2
+    },
+    "alerts": [
+        {
+            "timestamp": "2026-09-27T09:20:00+03:00",
+            "host": "host01",
+            "user": "carol",
+            "tty": "pts/2",
+            "pwd": "/tmp",
+            "target_user": "root",
+            "command": "/usr/bin/chmod 777 /srv/share",
+            "matched_alerts": [
+                "chmod 777"
+            ]
+        },
+        {
+            "timestamp": "2026-09-27T09:30:00+03:00",
+            "host": "host01",
+            "user": "carol",
+            "tty": "pts/2",
+            "pwd": "/tmp",
+            "target_user": "root",
+            "command": "/usr/bin/nc -lvp 4444",
+            "matched_alerts": [
+                "nc"
+            ]
+        },
+        {
+            "timestamp": "2026-09-27T09:32:00+03:00",
+            "host": "host01",
+            "user": "carol",
+            "tty": "pts/2",
+            "pwd": "/tmp",
+            "target_user": "root",
+            "command": "/usr/bin/nmap -sS 10.0.0.0/24",
+            "matched_alerts": [
+                "nmap"
+            ]
+        },
+        {
+            "timestamp": "2026-09-27T10:00:00+03:00",
+            "host": "host01",
+            "user": "dave",
+            "tty": "pts/3",
+            "pwd": "/home/dave",
+            "target_user": "root",
+            "command": "/usr/bin/dd if=/dev/zero of=/tmp/test.img bs=1M count=10",
+            "matched_alerts": [
+                "dd"
+            ]
+        },
+        {
+            "timestamp": "2026-09-27T10:10:00+03:00",
+            "host": "host01",
+            "user": "dave",
+            "tty": "pts/3",
+            "pwd": "/etc",
+            "target_user": "root",
+            "command": "/usr/bin/vim /etc/shadow",
+            "matched_alerts": [
+                "/etc/shadow"
+            ]
+        },
+        {
+            "timestamp": "2026-09-27T12:00:00+03:00",
+            "host": "host01",
+            "user": "carol",
+            "tty": "pts/2",
+            "pwd": "/tmp",
+            "target_user": "root",
+            "command": "/usr/bin/chmod 777 /tmp/public",
+            "matched_alerts": [
+                "chmod 777"
+            ]
+        },
+        {
+            "timestamp": "2026-09-27T12:05:00+03:00",
+            "host": "host01",
+            "user": "carol",
+            "tty": "pts/2",
+            "pwd": "/tmp",
+            "target_user": "root",
+            "command": "/usr/bin/nc 203.0.113.10 9001",
+            "matched_alerts": [
+                "nc"
+            ]
+        }
+    ],
+    "invalid_lines": 0
+}
